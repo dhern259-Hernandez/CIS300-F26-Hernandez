@@ -97,6 +97,18 @@ footer a    {
                 text-decoration: none;
             }
 
+form        {
+                display: flex;
+                flex-direction: column;
+                flex-wrap: nowrap;
+            }
+
+input, textarea 
+            {
+                margin-top: 1em;
+                margin-bottom: 1em;
+            }
+
 .link-image {
                 display: flex;
                 flex-flow: row wrap;
@@ -253,6 +265,24 @@ footer a    {
         height: auto;
     }
 
+    form
+    {
+        font-size: 1.2em;
+        width: 60%;
+        max-width: 50em;
+        display: grid;
+        grid-template-columns: 10em 1fr;
+        gap: 1em;
+        padding-left: 50px;
+    }
+
+    input[type="submit"]
+    {
+        grid-column: 2 / 3;
+        width: 10em;
+        height: 5em;
+    }
+
     footer a 
     {
         display: block;
@@ -264,6 +294,35 @@ footer a    {
     .art-gallery 
     {
         padding: 0 20px;
+    }
+
+    form
+    {
+        font-size: 1.5em;
+        width: 60%;
+        max-width: 35em;
+        display: grid;
+        grid-template-columns: 10em 1fr;
+        gap: 1em;
+        padding-left: 50px;
+    }
+
+    input[type="submit"]
+    {
+        grid-column: 2 / 3;
+        width: 10em;
+        height: 5em;
+    }
+
+    input[type="text"], input[type="email"]
+    {
+        font-size: 1.5em;
+    }
+
+    select 
+    {
+        font-size: 1.2em;
+        height: 2em;
     }
 
     .art, .reverse 
