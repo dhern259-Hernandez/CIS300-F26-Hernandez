@@ -64,8 +64,10 @@ nav a       {
 table       {
                 border: 2px solid #3399CC;
                 border-collapse: collapse;
-                margin-left: 200px;
+                margin-left: auto;
+                margin-right: auto;
                 margin-bottom: 50px;
+                margin-top: 100px;
             }
 
 td, th      {
@@ -179,7 +181,7 @@ input, textarea
 
 .art img    {
                 width: 540px;
-                height: 248px;
+                height: auto;
                 object-fit: cover;
                 border-top: 3px solid #a05a5b;
                 border-left: 3px solid #a05a5b;
@@ -188,8 +190,37 @@ input, textarea
                 border-radius: 15px;
             }
 
+.game 
+            {
+                width: 100%;
+                max-width: 800px;
+                display: block;
+                height: auto;
+                margin-left: auto;
+                margin-right: auto;
+            }
+
 .reverse    {
                 flex-direction: row-reverse;
+            }
+
+.language-images
+            {
+                display: flex;
+                justify-content: center;
+                gap: 20px;
+                padding: 20px;
+            }
+
+.language-images div 
+            {
+                width: 30%;
+            }
+
+.language-images img 
+            {
+                width: 100%;
+                height: auto;
             }
 
 @media (max-width: 700px) {
@@ -263,6 +294,18 @@ input, textarea
         width: 100%;
         max-width: 350px;
         height: auto;
+    }
+
+    .language-images div
+    {
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .language-images
+    {
+        flex-direction: column;
+        align-items: center;
     }
 
     form
